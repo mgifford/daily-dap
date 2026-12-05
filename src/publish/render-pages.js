@@ -3348,6 +3348,22 @@ export function renderDailyReportPage(report) {
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Daily DAP Report - ${escapeHtml(report.run_date)}</title>
   <meta name="description" content="Daily accessibility and performance scan results for the top U.S. government URLs on ${escapeHtml(report.run_date)}, powered by Lighthouse and axe-core." />
+
+<!-- Project visual identity -->
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon.ico" sizes="any">
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="https://mgifford.github.io/daily-dap/brand/apple-touch-icon.png" sizes="180x180">
+<meta property="og:image" content="https://mgifford.github.io/daily-dap/brand/social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Daily DAP. Measure government website quality. Follow the evidence over time.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mgifford.github.io/daily-dap/brand/social.png">
+<meta name="twitter:image:alt" content="Daily DAP. Measure government website quality. Follow the evidence over time.">
+
+  
   ${renderColorSchemeSetup()}
   ${renderSharedStyles()}
 </head>
@@ -3529,6 +3545,22 @@ export function renderDashboardPage({ latestReport, historyIndex = [], archiveUr
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Daily DAP - U.S. Government Website Quality Dashboard</title>
+
+<!-- Project visual identity -->
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon.ico" sizes="any">
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="https://mgifford.github.io/daily-dap/brand/apple-touch-icon.png" sizes="180x180">
+<meta property="og:image" content="https://mgifford.github.io/daily-dap/brand/social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Daily DAP. Measure government website quality. Follow the evidence over time.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mgifford.github.io/daily-dap/brand/social.png">
+<meta name="twitter:image:alt" content="Daily DAP. Measure government website quality. Follow the evidence over time.">
+
+  
   <meta name="description" content="Daily automated accessibility and performance benchmarks for the top 100 most-visited U.S. government websites, powered by Lighthouse and axe-core." />
   ${renderColorSchemeSetup()}
   ${renderSharedStyles()}
@@ -3722,6 +3754,22 @@ export function renderCodeQualityPage(report) {
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>HTML/CSS/JS Code Quality - Daily DAP - ${escapeHtml(runDate)}</title>
   <meta name="description" content="HTML, CSS, and JavaScript code quality audit results for the top U.S. government URLs on ${escapeHtml(runDate)}, including deprecated APIs, console errors, and vulnerable library detection." />
+
+<!-- Project visual identity -->
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon.ico" sizes="any">
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="https://mgifford.github.io/daily-dap/brand/apple-touch-icon.png" sizes="180x180">
+<meta property="og:image" content="https://mgifford.github.io/daily-dap/brand/social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Daily DAP. Measure government website quality. Follow the evidence over time.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mgifford.github.io/daily-dap/brand/social.png">
+<meta name="twitter:image:alt" content="Daily DAP. Measure government website quality. Follow the evidence over time.">
+
+  
   ${renderColorSchemeSetup()}
   <style>
     .audit-pass { color: var(--color-score-good, #2e7d32); font-weight: 700; }
@@ -3833,6 +3881,22 @@ export function renderArchiveIndexPage({ entries = [], generatedAt = null, displ
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Daily DAP - Report Archives</title>
+
+<!-- Project visual identity -->
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon.ico" sizes="any">
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="https://mgifford.github.io/daily-dap/brand/apple-touch-icon.png" sizes="180x180">
+<meta property="og:image" content="https://mgifford.github.io/daily-dap/brand/social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Daily DAP. Measure government website quality. Follow the evidence over time.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mgifford.github.io/daily-dap/brand/social.png">
+<meta name="twitter:image:alt" content="Daily DAP. Measure government website quality. Follow the evidence over time.">
+
+  
   <meta name="description" content="Downloadable zip archives of Daily DAP reports older than ${displayDays} days." />
   ${renderColorSchemeSetup()}
   ${renderSharedStyles()}
@@ -3867,6 +3931,22 @@ export function render404Page() {
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Page Not Found - Daily DAP</title>
   <meta name="description" content="The requested page could not be found. Return to the Daily DAP dashboard." />
+
+<!-- Project visual identity -->
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon.ico" sizes="any">
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="https://mgifford.github.io/daily-dap/brand/apple-touch-icon.png" sizes="180x180">
+<meta property="og:image" content="https://mgifford.github.io/daily-dap/brand/social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Daily DAP. Measure government website quality. Follow the evidence over time.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mgifford.github.io/daily-dap/brand/social.png">
+<meta name="twitter:image:alt" content="Daily DAP. Measure government website quality. Follow the evidence over time.">
+
+  
   ${renderColorSchemeSetup()}
   ${renderSharedStyles()}
 </head>
@@ -3895,6 +3975,22 @@ export function renderArchiveRedirectStub(runDate) {
   <meta http-equiv="refresh" content="0; url=../../archive/index.html" />
   <title>Report Archived - ${escapeHtml(runDate)}</title>
   <meta name="description" content="The Daily DAP report for ${escapeHtml(runDate)} has been archived." />
+
+<!-- Project visual identity -->
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon.ico" sizes="any">
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="https://mgifford.github.io/daily-dap/brand/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="https://mgifford.github.io/daily-dap/brand/apple-touch-icon.png" sizes="180x180">
+<meta property="og:image" content="https://mgifford.github.io/daily-dap/brand/social.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Daily DAP. Measure government website quality. Follow the evidence over time.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://mgifford.github.io/daily-dap/brand/social.png">
+<meta name="twitter:image:alt" content="Daily DAP. Measure government website quality. Follow the evidence over time.">
+
+  
   ${renderColorSchemeSetup()}
   ${renderSharedStyles()}
 </head>
