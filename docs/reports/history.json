@@ -1,7 +1,14 @@
 {
-  "generated_at": "2026-12-12T02:31:48.231Z",
+  "generated_at": "2026-12-13T01:13:29.205Z",
   "lookback_days": 31,
   "entries": [
+    {
+      "run_date": "2026-12-13",
+      "run_id": "run-2026-12-13-5242477393",
+      "report_path": "daily/2026-12-13/report.json",
+      "page_path": "daily/2026-12-13/index.html",
+      "generated_at": "2026-12-13T01:13:29.205Z"
+    },
     {
       "run_date": "2026-12-12",
       "run_id": "run-2026-12-12-8786d03d01",
@@ -211,13 +218,6 @@
       "report_path": "daily/2026-11-08/report.json",
       "page_path": "daily/2026-11-08/index.html",
       "generated_at": "2026-11-08T16:00:11.299Z"
-    },
-    {
-      "run_date": "2026-11-07",
-      "run_id": "run-2026-11-07-503da84792",
-      "report_path": "daily/2026-11-07/report.json",
-      "page_path": "daily/2026-11-07/index.html",
-      "generated_at": "2026-11-07T15:41:56.875Z"
     }
   ]
 }
