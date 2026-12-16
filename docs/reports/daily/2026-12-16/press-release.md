@@ -2,7 +2,7 @@ FOR IMMEDIATE RELEASE
 
 # U.S. Government Website Accessibility Report: December 16, 2026
 
-*Washington, D.C. -- December 16, 2026* -- A daily scan of 87 of the most-visited U.S. government websites found 168 accessibility barriers across 99 URLs today. The most common issues include Digital Motor Access, Visual Information Access, and Primary Content Identification.
+*Washington, D.C. -- December 16, 2026* -- A daily scan of 87 of the most-visited U.S. government websites found 161 accessibility barriers across 99 URLs today. The most common issues include Digital Motor Access, Primary Content Identification, and Document Structure Navigation.
 
 These barriers prevent Americans with disabilities from independently accessing essential government services. This is a single daily snapshot of the most popular ~99 pages in U.S. federal government web properties, as measured by the Digital Analytics Program (DAP).
 
@@ -12,15 +12,15 @@ Based on page traffic data and U.S. Census disability prevalence estimates (ACS 
 
 | Disability Group | Affected Page Loads | Estimated People Affected |
 |-----------------|---------------------|--------------------------|
-| Limited Reach and Strength | 18,458,680 | ~1,070,603 |
-| Limited Manipulation | 42,839,076 | ~985,299 |
-| Without Perception of Color | 13,210,144 | ~568,036 |
-| Limited Vision | 19,414,179 | ~446,526 |
-| Without Vision | 41,148,806 | ~411,488 |
-| Limited Language, Cognitive, and Learning Abilities | 7,442,512 | ~364,683 |
-| Without Hearing | 41,148,806 | ~123,446 |
+| Limited Reach and Strength | 20,282,910 | ~1,176,409 |
+| Limited Manipulation | 43,154,850 | ~992,562 |
+| Without Perception of Color | 11,322,514 | ~486,868 |
+| Limited Vision | 18,582,999 | ~427,409 |
+| Without Vision | 40,803,664 | ~408,037 |
+| Limited Language, Cognitive, and Learning Abilities | 7,779,889 | ~381,215 |
+| Without Hearing | 40,803,664 | ~122,411 |
 
-*Total page loads across all scanned URLs today: 56,357,187*
+*Total page loads across all scanned URLs today: 56,773,911*
 
 *Estimates use disability prevalence rates from the U.S. Census Bureau American Community Survey (ACS) 2022, supplemented by CDC, NIDCD, AFB, and NIH/NEI data. These are rough estimates intended to illustrate the scale of accessibility barriers, not precise measurements.*
 
@@ -30,7 +30,7 @@ The following accessibility issues were most frequently found across today's sca
 
 ### 1. `target-size`: Digital Motor Access
 
-*Found on 26 government websites today*
+*Found on 29 government websites today*
 
 Small touch targets act as a digital gatekeeper, excluding individuals with tremors, arthritis, or limited dexterity from accessing essential services independently. These technical failures transform a routine interaction into a source of failure, stripping away the autonomy of citizens who require a frictionless, accessible interface to participate in digital life. The approximately 58 million Americans with ambulatory or self-care disabilities are disproportionately impacted by inadequate touch target sizing on government mobile websites.
 
@@ -41,20 +41,9 @@ Small touch targets act as a digital gatekeeper, excluding individuals with trem
 - People with motor disabilities using alternative pointing devices
 - People in situational impairment contexts (e.g., commuting, holding a child)
 
-### 2. `color-contrast`: Visual Information Access
+### 2. `landmark-one-main`: Primary Content Identification
 
-*Found on 17 government websites today*
-
-Low contrast text is one of the most pervasive barriers on government websites, rendering critical information invisible to the approximately 26 million Americans with low vision or color blindness. When agency announcements, form instructions, error messages, or legal notices are displayed in insufficient contrast, affected citizens are denied equal access to the information they need to exercise their rights and access public services.
-
-**Affected groups:**
-
-- People with low vision including age-related vision loss
-- People who are color blind (approximately 8% of men, 0.5% of women)
-
-### 3. `landmark-one-main`: Primary Content Identification
-
-*Found on 16 government websites today*
+*Found on 18 government websites today*
 
 Without a main landmark, screen reader users lose their most efficient way to skip to the primary content of a government page. Every page visit requires tabbing through the entire navigation structure to reach the actual content, a significant time and effort burden that accumulates across repeated visits to government websites for citizens managing ongoing benefit cases or legal matters.
 
@@ -64,9 +53,9 @@ Without a main landmark, screen reader users lose their most efficient way to sk
 - People who are deaf and rely on visual-to-text tools
 - People with motor disabilities using keyboard navigation
 
-### 4. `heading-order`: Document Structure Navigation
+### 3. `heading-order`: Document Structure Navigation
 
-*Found on 16 government websites today*
+*Found on 18 government websites today*
 
 Screen reader users navigate complex government websites primarily through heading structure, using headings as a table of contents to jump between sections. Skipped heading levels break the logical document outline, causing confusion about the hierarchy of information and forcing users to re-read sections to understand the relationship between topics, adding significant time and effort to information-gathering tasks.
 
@@ -76,18 +65,28 @@ Screen reader users navigate complex government websites primarily through headi
 - People who are deaf and rely on visual-to-text tools
 - People with motor disabilities using keyboard navigation
 
-### 5. `label-content-name-mismatch`: Voice Control Activation
+### 4. `color-contrast`: Visual Information Access
 
 *Found on 14 government websites today*
 
-When the accessible name of an element does not match its visible text, voice control users cannot activate it using the words they see on screen. Saying "click Submit" to a button whose visual label is "Submit" but whose accessible name is "submitbtn" results in no action. This mismatch silently breaks voice control for citizens with motor disabilities who depend on this input method to interact with government websites.
+Low contrast text is one of the most pervasive barriers on government websites, rendering critical information invisible to the approximately 26 million Americans with low vision or color blindness. When agency announcements, form instructions, error messages, or legal notices are displayed in insufficient contrast, affected citizens are denied equal access to the information they need to exercise their rights and access public services.
+
+**Affected groups:**
+
+- People with low vision including age-related vision loss
+- People who are color blind (approximately 8% of men, 0.5% of women)
+
+### 5. `link-name`: Link Purpose Clarity
+
+*Found on 11 government websites today*
+
+Links without accessible names are completely useless to screen reader users who navigate government pages by jumping between links. An unnamed link could lead anywhere, and activating it unknowingly could trigger downloads, open unexpected pages, or initiate unintended processes. On government websites, unnamed links undermine the informed consent principle by preventing citizens from knowing where a link will take them.
 
 **Affected groups:**
 
 - People who are blind using screen readers
-- People with low vision relying on screen magnifiers
-- People who are deaf using keyboard navigation
-- People with motor disabilities using voice control software
+- People who are deaf and rely on visual-to-text tools
+- People with motor disabilities using keyboard navigation
 
 ## Accessibility Scores
 
@@ -95,10 +94,10 @@ Aggregate Lighthouse scores across 87 scanned U.S. government websites today:
 
 | Metric | Score |
 |--------|-------|
-| Accessibility | 93.26 |
-| Performance | 49.11 |
-| Best Practices | 86.29 |
-| SEO | 88.68 |
+| Accessibility | 93.51 |
+| Performance | 53.8 |
+| Best Practices | 86.55 |
+| SEO | 89.48 |
 
 ## About This Report
 
