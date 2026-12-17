@@ -1,0 +1,17 @@
+{
+  "run_id": "run-2026-12-17-c24a03936b",
+  "run_date": "2026-12-17",
+  "generated_at": "2026-12-17T16:20:33.624Z",
+  "files": [
+    {
+      "path": "docs/reports/daily/2026-12-17/report.json",
+      "sha256": "d41cab2248b32d265102aa6e198f5962437b1d55fc643d11d2caf355c7b6e10e",
+      "bytes": 604702
+    },
+    {
+      "path": "docs/reports/history.json",
+      "sha256": "72edb98fd8846e7c29c496a63b7008429f72879e5cf03f93c20ce7a7aaec4dbb",
+      "bytes": 7593
+    }
+  ]
+}
